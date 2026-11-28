@@ -54,6 +54,7 @@ plugins:
       date_from_meta:
         as_creation: date
       abstract_chars_count: -1
+      use_material_social_cards: false
 
 extra:
   social:
