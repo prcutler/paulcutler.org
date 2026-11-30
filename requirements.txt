@@ -1,6 +1,6 @@
 annotated-types==0.8.0
 anyio==4.16.0
-babel==2.18.0
+babel==2.19.0
 backrefs<=8.3.1
 bracex==3.2.4
 CacheControl==0.15.0
@@ -21,10 +21,10 @@ gitdb==4.0.12
 GitPython==3.2.1
 h11==0.16.0
 httpcore==1.0.9
-httpx==0.28.1
+httpx==0.29.0
 idna==3.20
 Jinja2==3.1.6
-Markdown==3.11.3
+Markdown==3.11.4
 markdown-it-py==4.3.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
