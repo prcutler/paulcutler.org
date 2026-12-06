@@ -2,7 +2,7 @@
 
 ![Phoebe Bridgers - Punisher (Blue with kind of Swirly Silver)](assets/punisher.jpg)
 
-## Now Spinning - November 2026
+## Now Spinning - December 2026
 
 <iframe
   src="https://prcutler.github.io/listenbrainz-widget/listenbrainz-now-playing.html"
@@ -16,15 +16,13 @@
 
 ### Newish Records
 
-* Phoebe Bridgers - [Lost Weekend](https://www.discogs.com/release/38135790-Phoebe-Bridgers-Lost-Weekend-)
-* Johnny Blue Skies and the Dark Clouds - [Mutiny After Midnight](https://www.discogs.com/master/4160569-Johnny-Blue-Skies-Mutiny-After-Midnight)
-
+* Peter Gabriel - o/i
+* Nine Inch Noize - Nine Inch Noize
 
 ### Older Records
 
 ### Streaming
 
-* Nine Inch Noize
 * George Michael - The Faith Tour
 
 
