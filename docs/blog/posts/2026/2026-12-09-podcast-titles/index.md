@@ -9,7 +9,7 @@ categories:
 ---
 
 In the latest episode of The Bootloader, I mix up Solidcraft for Solidworks and
-exclaim, “Naming things is hard!”. Coming up with podcast title month after
+exclaim, “Naming things is hard!”. Coming up with a podcast title month after
 month is also hard.
 
 Last December, in episode 27 “Don’t call it a comeback”, I used a quote from LL
@@ -35,12 +35,12 @@ This is a project I need to return to and see what progress has been made.
 
 Help I’m Alive (Episode 31, April 2026): This one is from another of my favorite
 bands, Metric. It was the lead single from their fourth album, Fantasies,
-rleased in December 2008. Tod covered the
+released in December 2008. Tod covered the
 [BambuHelper](https://github.com/Keralots/BambuHelper) project, which uses an
 ESP32-S3 as a second screen for your Bambu Labs 3D printer.
 
 Wave of Mutilation (Episode 32, May 2026) This one comes courtesy of The Pixies
-from their 1989, Doolittle. I first encountered The Pixies when I saw them open
+from their 1989 album, Doolittle. I first encountered The Pixies when I saw them open
 for U2 on their ZooTV tour supporting Achtung Baby. Tod covered
 [WaveOverhangs](https://waveoverhangs.com/), a new way to slice 3D models.
 
