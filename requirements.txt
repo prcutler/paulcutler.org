@@ -24,7 +24,7 @@ httpcore==1.0.9
 httpx==0.29.0
 idna==3.22
 Jinja2==3.1.6
-Markdown==3.11.4
+Markdown==3.11.5
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
@@ -46,7 +46,7 @@ platformdirs==4.16.0
 pycparser==3.12
 pydantic==2.14.4
 pydantic_core<=2.50.5
-Pygments==2.21.0
+Pygments==2.21.1
 pymdown-extensions==14.0.1
 python-dateutil==4.0.0
 PyYAML==6.0.5
